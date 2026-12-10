@@ -510,7 +510,7 @@
           "domain:pixelscan.net",
           "domain:ipleak.org"
         ],
-        "outboundTag": "direct"
+        "outboundTag": "blocked"
       },
       {
         "type": "field",
